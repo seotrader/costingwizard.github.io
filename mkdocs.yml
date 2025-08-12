@@ -1,0 +1,66 @@
+site_name: CostingWizard Documentation | תיעוד CostingWizard
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+  language: en
+  direction: ltr
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/toggle-switch-off-outline 
+        name: Switch to dark mode
+      primary: teal
+      accent: purple 
+    - scheme: slate 
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to light mode    
+      primary: teal
+      accent: lime
+
+extra:
+  alternate:
+    - name: English
+      link: /en/ 
+      lang: en
+    - name: עברית
+      link: /he/
+      lang: he
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search:
+      lang: 
+        - en
+        - he
+  - i18n:
+      default_language: en
+      languages:
+        en: English
+        he: עברית
+      nav_translations:
+        he:
+          Home: דף הבית
+          Getting Started: התחלה
+          Features: תכונות
+          FAQ: שאלות נפוצות
