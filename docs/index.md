@@ -1,17 +1,14 @@
-# Welcome to MkDocs
+# CostingWizard Documentation
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Welcome to the CostingWizard documentation! This guide will help you understand and make the most of our application.
 
-## Commands
+## Quick Start
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+1. [Getting Started](getting-started.md)
+2. [Features Overview](features.md)
+3. [FAQ](faq.md)
 
-## Project layout
+## Language Options
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+- [English](/) (current)
+- [עברית](/he/)

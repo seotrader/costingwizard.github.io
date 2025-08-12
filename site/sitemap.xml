@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>None./</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="None"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/"/>
+    </url>
+    <url>
+        <loc>Nonefaq/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonefaq/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/faq/"/>
+    </url>
+    <url>
+        <loc>Nonefeatures/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonefeatures/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/features/"/>
+    </url>
+    <url>
+        <loc>Nonegetting-started/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonegetting-started/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/getting-started/"/>
+    </url>
+    <url>
+        <loc>Noneen/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneen/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/en/"/>
+    </url>
+    <url>
+        <loc>Noneen/faq/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneen/faq/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/en/faq/"/>
+    </url>
+    <url>
+        <loc>Noneen/features/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneen/features/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/en/features/"/>
+    </url>
+    <url>
+        <loc>Noneen/getting-started/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneen/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/en/getting-started/"/>
+    </url>
+    <url>
+        <loc>Nonehe/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonehe/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/he/"/>
+    </url>
+    <url>
+        <loc>Nonehe/faq/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonehe/faq/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/he/faq/"/>
+    </url>
+    <url>
+        <loc>Nonehe/features/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonehe/features/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/he/features/"/>
+    </url>
+    <url>
+        <loc>Nonehe/getting-started/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonehe/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/he/getting-started/"/>
+    </url>
+    <url>
+        <loc>Nonehe/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="None"/>
+    </url>
+    <url>
+        <loc>Nonehe/faq/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonefaq/"/>
+    </url>
+    <url>
+        <loc>Nonehe/features/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/features/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonefeatures/"/>
+    </url>
+    <url>
+        <loc>Nonehe/getting-started/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonegetting-started/"/>
+    </url>
+    <url>
+        <loc>Nonehe/en/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/en/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneen/"/>
+    </url>
+    <url>
+        <loc>Nonehe/en/faq/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/en/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneen/faq/"/>
+    </url>
+    <url>
+        <loc>Nonehe/en/features/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/en/features/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneen/features/"/>
+    </url>
+    <url>
+        <loc>Nonehe/en/getting-started/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/en/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Noneen/getting-started/"/>
+    </url>
+    <url>
+        <loc>Nonehe/he/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/he/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonehe/"/>
+    </url>
+    <url>
+        <loc>Nonehe/he/faq/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/he/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonehe/faq/"/>
+    </url>
+    <url>
+        <loc>Nonehe/he/features/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/he/features/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonehe/features/"/>
+    </url>
+    <url>
+        <loc>Nonehe/he/getting-started/</loc>
+        <lastmod>2025-08-12</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="he" href="Nonehe/he/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="Nonehe/getting-started/"/>
+    </url>
+</urlset>

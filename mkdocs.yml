@@ -1,4 +1,5 @@
 site_name: CostingWizard Documentation | תיעוד CostingWizard
+
 theme:
   name: material
   features:
@@ -12,7 +13,6 @@ theme:
     - content.code.annotation
     - content.code.copy
   language: en
-  direction: ltr
   palette:
     - scheme: default
       toggle:
@@ -27,14 +27,29 @@ theme:
       primary: teal
       accent: lime
 
-extra:
-  alternate:
-    - name: English
-      link: /en/ 
-      lang: en
-    - name: עברית
-      link: /he/
-      lang: he
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+          nav:
+            - Home: index.md
+            - Getting Started: getting-started.md
+            - Features: features.md
+            - FAQ: faq.md
+        - locale: he
+          name: עברית
+          build: true
+          site_name: תיעוד CostingWizard
+          nav:
+            - דף הבית: index.md
+            - התחלה: getting-started.md
+            - תכונות: features.md
+            - שאלות נפוצות: faq.md
 
 markdown_extensions:
   - tables
@@ -47,20 +62,3 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.tabbed:
       alternate_style: true
-
-plugins:
-  - search:
-      lang: 
-        - en
-        - he
-  - i18n:
-      default_language: en
-      languages:
-        en: English
-        he: עברית
-      nav_translations:
-        he:
-          Home: דף הבית
-          Getting Started: התחלה
-          Features: תכונות
-          FAQ: שאלות נפוצות
